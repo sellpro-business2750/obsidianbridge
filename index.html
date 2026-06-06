@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>Verbinde mit Obsidian…</title>
+  </head>
+  <body>
+    <p>Leite zurück nach Obsidian…</p>
+    <script>
+      // Nimmt ?code=...&state=... von Google und reicht es an Obsidian weiter.
+      var params = window.location.search;
+      window.location.replace("obsidian://google-sync" + params);
+    </script>
+  </body>
+</html>
